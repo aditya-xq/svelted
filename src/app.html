@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+		<!-- SEO defaults — override per page via <svelte:head> -->
+		<title>Svelted</title>
+		<meta name="description" content="An opinionated starter template for SvelteKit projects — the fastest way to build personal webapps with coding agents." />
+		<!-- <link rel="canonical" href="https://your-domain.com/" /> -->
+
+		<!-- Open Graph -->
+		<meta property="og:type" content="website" />
+		<meta property="og:site_name" content="Svelted" />
+		<meta property="og:title" content="Svelted" />
+		<meta property="og:description" content="An opinionated starter template for SvelteKit projects — the fastest way to build personal webapps with coding agents." />
+		<!-- <meta property="og:url" content="https://your-domain.com/" /> -->
+		<!-- <meta property="og:image" content="https://your-domain.com/og.png" /> --><!-- 1200x630 recommended -->
+
+		<!-- Twitter -->
+		<meta name="twitter:card" content="summary" />
+		<meta name="twitter:title" content="Svelted" />
+		<meta name="twitter:description" content="An opinionated starter template for SvelteKit projects — the fastest way to build personal webapps with coding agents." />
+
+		<meta name="theme-color" content="#1e293b" />
+
+		%sveltekit.head%
+	</head>
+	<body data-sveltekit-preload-data="hover">
+		<div style="display: contents">%sveltekit.body%</div>
+	</body>
+</html>

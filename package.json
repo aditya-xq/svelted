@@ -1,0 +1,39 @@
+{
+	"name": "svelted",
+	"private": true,
+	"license": "MIT",
+	"version": "0.0.1",
+	"type": "module",
+	"description": "An opinionated starter template for SvelteKit projects — the fastest way to build personal webapps with coding agents",
+	"packageManager": "pnpm@11.22.0",
+	"engines": {
+		"node": ">=22"
+	},
+	"scripts": {
+		"dev": "vite dev",
+		"build": "vite build",
+		"preview": "vite preview",
+		"prepare": "svelte-kit sync || echo ''",
+		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --tsgo",
+		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --tsgo --watch",
+		"lint": "biome check .",
+		"format": "biome format --write .",
+		"test": "vitest run",
+		"test:watch": "vitest",
+		"test:e2e": "playwright test"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.5.9",
+		"@playwright/test": "^1.62.1",
+		"@sveltejs/adapter-auto": "^7.0.1",
+		"@sveltejs/kit": "^2.63.0",
+		"@sveltejs/vite-plugin-svelte": "^7.1.2",
+		"@types/node": "^26.2.0",
+		"@typescript/native": "npm:typescript@^7.0.2",
+		"svelte": "^5.56.9",
+		"svelte-check": "^4.6.0",
+		"typescript": "^6.0.3",
+		"vite": "^8.2.2",
+		"vitest": "^4.1.11"
+	}
+}

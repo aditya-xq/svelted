@@ -1,0 +1,29 @@
+# Svelted
+
+> An opinionated starter template for SvelteKit projects — the fastest and most efficient way to build personal webapps with coding agents.
+
+Stack: Svelte 5 (runes mode enforced), SvelteKit 2, Vite 8, TypeScript 7 via native tsgo type-checking, Biome (format + lint), Vitest (unit), Playwright (e2e), pnpm 11.
+
+## Commands
+
+- `pnpm dev` — start dev server
+- `pnpm build` / `pnpm preview` — production build and preview
+- `pnpm check` — type-check with svelte-check on the native TypeScript compiler
+- `pnpm lint` / `pnpm format` — Biome lint and format
+- `pnpm test` — unit tests (Vitest); colocate as `*.test.ts`
+- `pnpm test:e2e` — Playwright specs in `tests/`, served from a production build
+
+## Structure
+
+- `src/routes/` — SvelteKit file-based routing
+- `src/lib/` — shared code, importable via the `$lib` alias
+- `tests/` — Playwright e2e specs
+- `static/` — static assets served at root
+
+## Conventions
+
+- Tabs for indentation, double quotes, Biome-enforced
+- TypeScript strict mode everywhere
+- Requires Node.js >= 22 and pnpm 11
+
+License: MIT
